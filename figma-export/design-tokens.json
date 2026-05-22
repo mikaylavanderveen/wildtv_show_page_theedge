@@ -1,0 +1,22 @@
+{
+  "name": "Wild TV global header",
+  "version": "2026-05-21",
+  "sourceFiles": [
+    "index.html",
+    "styles.css",
+    "main.js"
+  ],
+  "breakpointDesktop": "64rem",
+  "colors": {
+    "brand": "#E4002B",
+    "brandText": "#ED2040",
+    "text": "#ffffff",
+    "headerBackground": "rgba(0, 0, 0, 0.65)"
+  },
+  "figmaNote": "JSON documents design tokens only. Figma cannot import this file as a layout. Use wildtv-header-standalone.html with the html.to.design plugin or host the file at a public URL.",
+  "states": {
+    "desktop": "Viewport width >= 1024px (64rem)",
+    "mobile": "Viewport width < 1024px",
+    "mobileMenuOpen": "Add class nav-open to html or click Menu button"
+  }
+}
